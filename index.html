@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To-Do List</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+    background: #1f2a44;
+    font-family: Arial, sans-serif;
+  }
+
+  .app {
+    width: 100%;
+    max-width: 440px;
+    height: fit-content;
+    padding: 24px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+
+  h1 { margin-bottom: 16px; color: #101828; }
+
+  .add-row { display: flex; gap: 8px; }
+  .add-row input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d0d5dd;
+    border-radius: 10px;
+    font-size: 16px;
+  }
+  .add-row button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    background: #12b76a;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .add-row button:hover { background: #0e9f5c; }
+
+  input:focus-visible, button:focus-visible { outline: 3px solid #f79009; }
+
+  .filters { display: flex; gap: 8px; margin: 16px 0; }
+  .filters button {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+  }
+  .filters button.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+
+  ul { list-style: none; }
